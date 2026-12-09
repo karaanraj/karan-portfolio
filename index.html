@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Karan Raj — Software Engineer building backend systems, C++ engines, and applied AI tools.">
+  <title>Karan Raj — Software Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">KR</span>
+        <span>Karan Raj</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Links</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Backend · Systems · Applied AI</p>
+        <h1>Building reliable backends, C++ engines, and practical developer tools.</h1>
+        <p class="lead">
+          I'm Karan Raj (<span id="gh-handle">@karaanraj</span>). I enjoy working close to the metal
+          and the data—from C++ packet inspectors and HNSW vector databases to concurrency-safe
+          booking APIs and Python ML pipelines.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="https://github.com/karaanraj" target="_blank" rel="noopener noreferrer">
+            GitHub Profile
+          </a>
+          <span class="copy">
+            <button
+              type="button"
+              class="btn btn-ghost copy-button"
+              command="--copy"
+              commandfor="portfolio-url"
+              aria-label="Copy portfolio link"
+            >
+              <span class="copy-label">Copy Link</span>
+            </button>
+            <span class="tip" role="status"></span>
+          </span>
+          <span id="portfolio-url" class="sr-only">https://karaanraj.github.io/karan-portfolio/</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Selected Projects</h2>
+            <p class="section-sub">Public repositories built and shipped on GitHub.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems &amp; C++</button>
+            <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend &amp; APIs</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <article class="card" data-category="systems ai">
+            <div class="card-top">
+              <span class="tag">C++ · Systems &amp; AI</span>
+              <a class="card-link" href="https://github.com/karaanraj/VectorDB-CPP-RAG" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>VectorDB-CPP-RAG</h3>
+            <p>
+              Vector database written from scratch in C++ implementing HNSW, KD-Tree, and Brute-Force
+              search side by side with Cosine/Euclidean/Manhattan metrics, 2D PCA visualization, and a
+              local Ollama RAG pipeline.
+            </p>
+            <ul class="stack-list">
+              <li>C++</li>
+              <li>HNSW</li>
+              <li>KD-Tree</li>
+              <li>Ollama RAG</li>
+              <li>REST API</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="systems">
+            <div class="card-top">
+              <span class="tag">C++ · Networking</span>
+              <a class="card-link" href="https://github.com/karaanraj/packet-analyzer" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Packet Analyzer (DPI Engine)</h3>
+            <p>
+              Deep Packet Inspection engine in C++ that parses raw PCAP captures, extracts TLS SNI
+              from Client Hello handshakes, classifies traffic by application, and enforces domain blocks.
+            </p>
+            <ul class="stack-list">
+              <li>C++</li>
+              <li>PCAP Parsing</li>
+              <li>TLS SNI</li>
+              <li>DPI</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="backend">
+            <div class="card-top">
+              <span class="tag">Node.js · Distributed Backend</span>
+              <a class="card-link" href="https://github.com/karaanraj/seatsync-backend" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>SeatSync Backend</h3>
+            <p>
+              High-concurrency ticket booking engine preventing double bookings via atomic Redis
+              <code>SET NX EX</code> seat locks, PostgreSQL <code>SELECT ... FOR UPDATE</code> row
+              locks, idempotency keys, and server-side pricing.
+            </p>
+            <ul class="stack-list">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>PostgreSQL</li>
+              <li>Redis</li>
+              <li>BullMQ</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="backend">
+            <div class="card-top">
+              <span class="tag">Python · FastAPI</span>
+              <a class="card-link" href="https://github.com/karaanraj/bulk-certificate-generator" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Bulk Certificate Generator</h3>
+            <p>
+              Automated bulk certificate generation REST API built with FastAPI, SQLAlchemy persistence,
+              and programmatic PDF rendering via ReportLab.
+            </p>
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>SQLAlchemy</li>
+              <li>ReportLab</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="ai">
+            <div class="card-top">
+              <span class="tag">Python · Computer Vision</span>
+              <a class="card-link" href="https://github.com/karaanraj/guava-pest-disease-detection" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Guava Pest &amp; Disease Detection</h3>
+            <p>
+              Deep learning classification system built with EfficientNetB3, CLAHE contrast
+              preprocessing, and Grad-CAM visual explanations for agricultural disease diagnosis.
+            </p>
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>EfficientNetB3</li>
+              <li>CLAHE</li>
+              <li>Grad-CAM</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="backend">
+            <div class="card-top">
+              <span class="tag">Python · Flask API</span>
+              <div class="card-links">
+                <a class="card-link" href="https://job-feed-starter-beta-three.vercel.app/jobs?city=Pune&q=analyst" target="_blank" rel="noopener noreferrer">
+                  Live API ↗
+                </a>
+                <a class="card-link" href="https://github.com/karaanraj/job-feed-starter" target="_blank" rel="noopener noreferrer">
+                  Source ↗
+                </a>
+              </div>
+            </div>
+            <h3>Fresher Job Feed API</h3>
+            <p>
+              Data-cleaning pipeline and searchable Flask endpoint (<code>GET /jobs</code>) with
+              case-insensitive city alias normalization, URL tracking-param deduplication, and pytest
+              coverage deployed on Vercel.
+            </p>
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>pytest</li>
+              <li>Vercel</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="backend">
+            <div class="card-top">
+              <span class="tag">Next.js · Full-Stack</span>
+              <a class="card-link" href="https://github.com/karaanraj/influencer-marketplace" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Influencer Marketplace</h3>
+            <p>
+              Full-stack marketplace web application connecting creators and brands, built with Next.js
+              and modern JavaScript.
+            </p>
+            <ul class="stack-list">
+              <li>Next.js</li>
+              <li>JavaScript</li>
+              <li>Web App</li>
+            </ul>
+          </article>
+        </div>
+
+        <p id="filter-status" class="sr-only" role="status"></p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Core Stack</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <p>C++, Python, JavaScript, SQL, HTML/CSS</p>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Data</h3>
+            <p>Node.js, Express, FastAPI, Flask, PostgreSQL, Redis, SQLAlchemy, BullMQ</p>
+          </div>
+          <div class="skill-group">
+            <h3>Systems &amp; AI</h3>
+            <p>HNSW / Vector Search, PCAP / TLS Inspection, EfficientNet, Grad-CAM, Ollama RAG</p>
+          </div>
+          <div class="skill-group">
+            <h3>Practice &amp; Tooling</h3>
+            <p>Git, pytest, REST APIs, Data Structures &amp; Algorithms (C++ / Python), Vercel</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <h2>Connect &amp; Code</h2>
+          <p class="section-sub">
+            All projects, source code, and problem-solving repositories are hosted on GitHub.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://github.com/karaanraj" target="_blank" rel="noopener noreferrer">
+            github.com/karaanraj ↗
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/karaanraj/karan-portfolio" target="_blank" rel="noopener noreferrer">
+            Portfolio Repo ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Karan Raj · Built with semantic HTML, CSS, and vanilla JS</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
